@@ -186,8 +186,8 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
       <p class="intro-cn">抖音主题插件官方源</p>
       <p class="lede">选择与你设备匹配的安装包，或直接将官方源添加到 Sileo。源地址不变，刷新即可获取新版本。</p>
       <div class="release-status" aria-label="当前版本信息">
-        <span class="status-item"><span class="status-dot" aria-hidden="true"></span><span class="status-label">LATEST</span> <span id="latest-version">0.2.03-2</span></span>
-        <span class="status-item"><span class="status-label">UPDATED</span> <span id="updated-date">2026.11.20</span></span>
+        <span class="status-item"><span class="status-dot" aria-hidden="true"></span><span class="status-label">LATEST</span> <span id="latest-version">1.1.6-beta1</span></span>
+        <span class="status-item"><span class="status-label">UPDATED</span> <span id="updated-date">2026.12.05</span></span>
       </div>
       <div class="device-panel" aria-live="polite">
         <div class="device-heading"><span>DEVICE / 设备识别</span><span class="device-local">LOCAL</span></div>
@@ -220,7 +220,7 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
           <code class="source-url" id="qnq-source-url">https://h7ang0.github.io/taozi/appstore</code>
           <button class="copy-button" id="copy-qnq" type="button" aria-label="复制全能签软件源地址">复制</button>
         </div>
-        <p class="qnq-note">免越狱：用全能签签名抖音时注入 ThemeDuo 动态库即可。手动添加：全能签 → 资源 → 软件源 → 添加第三方软件源。</p>
+        <p class="qnq-note">当前暂无可用动态库。</p>
       </div>
       <div class="qnq-block">
         <a class="secondary-action" id="lcsign-link" href="loadcontroller://addsource?url=https%3A%2F%2Fh7ang0.github.io%2Ftaozi%2Fsource.json">
@@ -231,46 +231,26 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
           <code class="source-url" id="lcsign-source-url">https://h7ang0.github.io/taozi/source.json</code>
           <button class="copy-button" id="copy-lcsign" type="button" aria-label="复制 LCSign 软件源地址">复制</button>
         </div>
-        <p class="qnq-note">免越狱：用 LCSign 签名抖音时注入 ThemeDuo 动态库即可。手动添加：LCSign → 设置 → 软件源 → 添加。</p>
+        <p class="qnq-note">当前暂无可用动态库。</p>
       </div>
-      <p class="support-note"><strong>UNSIGNED / 未签名</strong><br>支持 ROOTLESS · ROOTFUL · ROOTHIDE</p>
+      <p class="support-note"><strong>UNSIGNED / 未签名</strong><br>支持 ROOTLESS</p>
     </div>
   </aside>
   <div class="content">
     <section class="section downloads-section" id="packages" aria-labelledby="packages-title">
       <div class="section-heading">
         <h2 id="packages-title">插件列表</h2>
-        <span class="section-meta" id="package-count">3 PACKAGES</span>
+        <span class="section-meta" id="package-count">1 PACKAGE</span>
       </div>
-      <p class="section-desc" id="package-description">三个包功能一致，按越狱环境区分注入目录。下载前请确认设备环境。</p>
+      <p class="section-desc" id="package-description">适用于无根越狱环境。</p>
       <div class="package-list">
         <article class="package-row" data-package-kind="deb">
           <div class="package-main">
             <div class="package-title-line"><h3 class="package-title">ThemeDuo</h3><span class="env-tag">无根 / Rootless</span></div>
             <code class="bundle-id">com.xiaotaozi.themeduo</code>
-            <div class="package-specs"><span>v0.2.03-2</span><span>iphoneos-arm64</span></div>
+            <div class="package-specs"><span>v1.1.6-beta1</span><span>iphoneos-arm64</span></div>
           </div>
-          <a class="download-link" href="https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo_0.2.03-2_9aafb4244a34_iphoneos-arm64.deb" download aria-label="下载 ThemeDuo 无根版 deb 安装包">
-            <span>下载 .DEB</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 20h14"/></svg>
-          </a>
-        </article>
-        <article class="package-row" data-package-kind="deb">
-          <div class="package-main">
-            <div class="package-title-line"><h3 class="package-title">ThemeDuo 有根版</h3><span class="env-tag">有根 / Rootful</span></div>
-            <code class="bundle-id">com.xiaotaozi.themeduo.rootful</code>
-            <div class="package-specs"><span>v0.0.2-beta</span><span>iphoneos-arm</span></div>
-          </div>
-          <a class="download-link" href="https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo.rootful_0.0.2-beta_iphoneos-arm.deb" download aria-label="下载 ThemeDuo 有根版 deb 安装包">
-            <span>下载 .DEB</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 20h14"/></svg>
-          </a>
-        </article>
-        <article class="package-row" data-package-kind="deb">
-          <div class="package-main">
-            <div class="package-title-line"><h3 class="package-title">ThemeDuo 隐根版</h3><span class="env-tag">隐根 / RootHide</span></div>
-            <code class="bundle-id">com.xiaotaozi.themeduo.roothide</code>
-            <div class="package-specs"><span>v0.0.2-beta</span><span>iphoneos-arm64e</span></div>
-          </div>
-          <a class="download-link" href="https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo.roothide_0.0.2-beta_iphoneos-arm64e.deb" download aria-label="下载 ThemeDuo 隐根版 deb 安装包">
+          <a class="download-link" href="https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo_1.1.6-beta1_iphoneos-arm64.deb" download aria-label="下载 ThemeDuo 无根版 deb 安装包">
             <span>下载 .DEB</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 20h14"/></svg>
           </a>
         </article>
@@ -295,37 +275,6 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
         </div>
         <p class="section-desc">在 Sileo 中刷新源，即可拿到新版本。</p>
         <ol class="changelog-list">
-          <li class="log-item">
-            <div class="log-heading"><span class="log-version">0.2.03-2<span class="latest-marker">LATEST</span></span><time class="log-date" datetime="2026-11-20">2026.11.20</time></div>
-            <ul class="log-lines">
-              <li>补上直播播放器带调用追踪参数的音频启动与停止接口。</li>
-              <li>旧直播预览清除卡片数据后，仍持有同一播放会话时会回收音频输出。</li>
-            </ul>
-          </li>
-          <li class="log-item">
-            <div class="log-heading"><span class="log-version">0.2.03-1</span><time class="log-date" datetime="2026-11-20">2026.11.20</time></div>
-            <ul class="log-lines">
-              <li>修正首页切换视频时旧播放器解绑的暂停顺序。</li>
-              <li>修正全屏列表停稳后仍保留旧直播声音的交接问题。</li>
-            </ul>
-          </li>
-          <li class="log-item">
-            <div class="log-heading"><span class="log-version">0.2.03</span><time class="log-date" datetime="2026-11-20">2026.11.20</time></div>
-          </li>
-          <li class="log-item">
-            <div class="log-heading"><span class="log-version">0.1.48</span><time class="log-date" datetime="2026-11-06">2026.11.06</time></div>
-          </li>
-          <li class="log-item">
-            <div class="log-heading"><span class="log-version">0.0.2-beta</span><time class="log-date" datetime="2026-10-25">2026.10.25</time></div>
-            <ul class="log-lines">
-              <li>官方源上线 GitHub Pages：无根 / 有根 / 隐根三个包，Sileo 可直接加源</li>
-              <li>插件面板新增「越狱源」，一键跳转 Sileo 添加官方源</li>
-            </ul>
-          </li>
-          <li class="log-item">
-            <div class="log-heading"><span class="log-version">0.0.1-beta</span><time class="log-date" datetime="2026-10-25">2026.10.25</time></div>
-            <ul class="log-lines"><li>首个 beta：玻璃主题、全局样式、首页顶栏、底栏 PNG、消息卡片</li></ul>
-          </li>
         </ol>
       </section>
       <section class="section dylib-section" id="dylib" aria-labelledby="dylib-title">
@@ -333,14 +282,10 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
           <h2 id="dylib-title">动态库下载</h2>
           <span class="section-meta">MANUAL</span>
         </div>
-        <p class="section-desc">不想安装 deb 时，可直接获取动态库。</p>
+        <p class="section-desc">当前暂无可用动态库。</p>
         <div class="file-box">
-          <h3 class="file-name">ThemeDuo.dylib</h3>
-          <p class="file-meta">dylib/ThemeDuo.dylib<br>3,314 KB</p>
-          <a class="download-link dylib-link" href="https://h7ang0.github.io/taozi/dylib/ThemeDuo.dylib" download aria-label="下载 ThemeDuo 动态库">
-            <span>下载 .DYLIB</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 20h14"/></svg>
-          </a>
-          <p class="manual-note">适用于手动注入，请将文件放入与你的越狱环境对应的注入目录。</p>
+          <h3 class="file-name">暂无动态库</h3>
+          <p class="file-meta"></p>
         </div>
       </section>
     </div>

@@ -8,7 +8,7 @@
 
 ### 插件内一键添加
 
-ThemeDuo 0.0.2-beta 的面板里新增了「越狱源」分区，点击「添加越狱源」会直接打开 Sileo
+在 ThemeDuo 面板中点击「添加越狱源」，会打开 Sileo
 的「添加源」弹窗并把源地址预填好，确认即可。
 
 ### 手动添加
@@ -20,26 +20,10 @@ ThemeDuo 0.0.2-beta 的面板里新增了「越狱源」分区，点击「添加
 
 源未做 GPG 签名，Sileo 首次添加会提示一次「未签名」，选择继续即可。
 
-## 源内三个包
+## 当前安装包
 
-三个包功能完全一致，只按越狱环境区分注入目录与架构标签。
-
-| 包名 | 显示名 | 架构 | 注入目录 |
-|---|---|---|---|
-| `com.xiaotaozi.themeduo` | ThemeDuo | `iphoneos-arm64` | `/var/jb/Library/MobileSubstrate/DynamicLibraries` |
-| `com.xiaotaozi.themeduo.rootful` | ThemeDuo 有根版 | `iphoneos-arm` | `/Library/MobileSubstrate/DynamicLibraries` |
-| `com.xiaotaozi.themeduo.roothide` | ThemeDuo 隐根版 | `iphoneos-arm64e` | bootstrap 相对根 `/Library/MobileSubstrate/DynamicLibraries` |
-
-全部只注入抖音 `com.ss.iphone.ugc.Aweme`，依赖 `firmware (>= 15.0)` 与
-`mobilesubstrate (>= 0.9.5000)`。
-
-### 从 0.0.1-beta 升级
-
-0.0.1-beta 三个包用的是同一个 Debian 包名 `com.xiaotaozi.themeduo`。0.0.2-beta 起
-无根版保留原包名（可原地升级），有根版与隐根版改用带后缀的包名。
-
-已经手动装过 0.0.1-beta **有根／隐根**包的用户，请先在包管理器里移除旧的
-`com.xiaotaozi.themeduo`，再从本源安装对应版本，避免两套同时注入。
+源内提供 ThemeDuo 1.1.6-beta1 无根版，包名为 `com.xiaotaozi.themeduo`，架构为 `iphoneos-arm64`。
+插件注入抖音 `com.ss.iphone.ugc.Aweme`，依赖 iOS 15 或以上版本和 MobileSubstrate。
 
 ## 首页
 
@@ -57,11 +41,11 @@ iPhone 上点一下就会打开 Sileo 并预填源地址。
 
 ```
 index.html          首页（越狱源页：头像/名称/一键跳转/插件列表/更新日志）
-Packages            apt 索引，每个环境一段
+Packages            apt 索引
 Packages.gz         索引压缩包
 Release             扁平源元数据
-debs/               三个 deb 包
-dylib/              手动安装用的 ThemeDuo.dylib（index.json 为清单）
+debs/               当前无根 deb 包
+dylib/              动态库清单（当前为空）
 ```
 
 这是一个扁平源（flat repo），`Release` 与 `Packages` 都在仓库根目录，Sileo 添加
