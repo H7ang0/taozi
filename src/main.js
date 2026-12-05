@@ -187,36 +187,15 @@ function makeElement(tag, className, text) {
   return element;
 }
 
-async function loadChangelog() {
+async function loadReleaseMetadata() {
   try {
     const response = await fetch(new URL('changelog.json', REPOSITORY_URL), { cache: 'no-cache' });
     if (!response.ok) return;
     const data = await response.json();
-    if (!Array.isArray(data.entries) || !data.entries.length) return;
-
-    document.querySelector('#latest-version').textContent = data.latest || data.entries[0].version;
-    document.querySelector('#updated-date').textContent = displayDate(data.updated || data.entries[0].date);
-
-    const entries = data.entries.map((entry, index) => {
-      const item = makeElement('li', 'log-item');
-      const heading = makeElement('div', 'log-heading');
-      const version = makeElement('span', 'log-version', entry.version);
-      if (index === 0) version.appendChild(makeElement('span', 'latest-marker', 'LATEST'));
-      const date = makeElement('time', 'log-date', displayDate(entry.date));
-      date.setAttribute('datetime', entry.date || '');
-      heading.append(version, date);
-      item.appendChild(heading);
-
-      if (Array.isArray(entry.lines) && entry.lines.length) {
-        const lines = makeElement('ul', 'log-lines');
-        entry.lines.forEach(line => lines.appendChild(makeElement('li', '', line)));
-        item.appendChild(lines);
-      }
-      return item;
-    });
-    document.querySelector('.changelog-list').replaceChildren(...entries);
+    if (data.latest) document.querySelector('#latest-version').textContent = data.latest;
+    if (data.updated) document.querySelector('#updated-date').textContent = displayDate(data.updated);
   } catch {
-    // The verified static release history remains visible when remote data is unavailable.
+    // Keep the version supplied by the static page.
   }
 }
 
@@ -240,5 +219,5 @@ async function loadDylib() {
   }
 }
 
-loadChangelog();
+loadReleaseMetadata();
 loadDylib();

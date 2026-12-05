@@ -27,8 +27,7 @@
 
 ## 首页
 
-`index.html` 就是越狱源页：**头像 · 名称 · 一键添加到 Sileo · 插件列表 · 更新日志**。
-：**头像 · 名称 · 一键添加到 Sileo · 插件列表 · 更新日志**。
+`index.html` 就是越狱源页：**头像 · 名称 · 一键添加到 Sileo · 插件列表**。
 「一键添加到 Sileo」是一条真实链接，指向
 `sileo://source/https://h7ang0.github.io/taozi/`，
 iPhone 上点一下就会打开 Sileo 并预填源地址。
@@ -40,7 +39,7 @@ iPhone 上点一下就会打开 Sileo 并预填源地址。
 ## 目录结构
 
 ```
-index.html          首页（越狱源页：头像/名称/一键跳转/插件列表/更新日志）
+index.html          首页（越狱源页：头像/名称/一键跳转/插件列表）
 Packages            apt 索引
 Packages.gz         索引压缩包
 Release             扁平源元数据
@@ -60,14 +59,9 @@ gzip -dc Packages.gz | diff - Packages
 
 ## ©小桃子 2026
 
-## 更新日志
-
-`changelog.json` 是更新日志的唯一数据源，首页的「更新日志」区块会直接读它。
-本机上的发布台（`ni/release-console/index.html`，不入库）提交时会自动带上这个文件。
-
 ## 本地发布台
 
-`ni/release-console/index.html` 是放在本机、**不入仓库**的发布台：填 PAT → 选 .deb → 写更新日志 → 一次提交。
+`ni/release-console/index.html` 是放在本机、**不入仓库**的发布台：填 PAT → 选 .deb → 一次提交。
 它直接从 .deb 里读出包名 / 版本 / 架构 / 依赖，生成 `Packages`、`Packages.gz`、`Release`
 和 `changelog.json`；还能上传 `.dylib` 到 `dylib/`（同时写 `dylib/index.json` 供首页列出来）。
 最后通过 Git Data API 做成一个提交，旧版本 deb 与旧动态库会被自动移除。
