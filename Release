@@ -4,9 +4,9 @@ Suite: stable
 Codename: stable
 Components: main
 Description: ThemeDuo 越狱源 - 抖音主题插件官方源
-Icon: https://h7ang0.github.io/taozi/CydiaIcon.png
+Icon: https://h7ang0.github.io/taozi/CydiaIcon.png?v=376748f5cf5b
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
-Date: Sat, 05 Dec 2026 14:12:26 GMT
+Date: Sat, 05 Dec 2026 14:26:39 GMT
 SHA256:
  bc8fa7ccd9b3114ed99fa1720de9e5933f3a1c8c917492f147268cd77471aa6a 2094 Packages
  e3b7ccfaa758bc9604f3648fdd80db1bcf5adac7eacaeadaf89cec80266e17a1 710 Packages.gz
