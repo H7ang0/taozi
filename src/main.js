@@ -2,7 +2,7 @@ const REPOSITORY_URL = 'https://h7ang0.github.io/taozi/';
 const QNQ_SOURCE_URL = 'https://h7ang0.github.io/taozi/appstore';
 const LCSIGN_SOURCE_URL = 'https://h7ang0.github.io/taozi/source.json';
 // 上传 IPA 后填入完整地址或站内路径，例如 'ipa/ThemeDuo.ipa'。
-const IPA_DOWNLOAD_URL = '';
+const IPA_DOWNLOAD_URL = 'https://alist.xunhuisi.store/d/%E5%B7%A1%E5%9B%9E%E5%AF%BA%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8/%E5%B7%A1%E5%9B%9E%E5%AF%BA/%E5%AE%98%E6%9B%BF%E5%B7%B2%E6%B3%A8%E5%85%A5.ipa';
 const copyButton = document.querySelector('#copy-source');
 const copyQnqButton = document.querySelector('#copy-qnq');
 const copyLcsignButton = document.querySelector('#copy-lcsign');
@@ -86,11 +86,11 @@ function applyPackageRule(requestedRule = systemOverride.value) {
     const prefix = requestedRule === 'auto' && currentDevice.major !== null
       ? `已识别为 ${currentDevice.device === 'iPad' ? 'iPadOS' : 'iOS'} ${currentDevice.major}.x，`
       : '已手动切换，';
-    description.textContent = `${prefix}仅显示适用于 iOS 26、27 及更高版本的 IPA 安装包。`;
+    description.textContent = `${prefix}当前显示 IPA 安装包。`;
   } else if (rule === 'legacy') {
     description.textContent = 'iOS 18 或更早版本请根据越狱环境选择 DEB；仅按系统版本无法判断 Rootless、Rootful 或 RootHide。';
   } else {
-    description.textContent = '正在显示全部安装包。DEB 按越狱环境区分，IPA 适用于 iOS 26 或更高版本。';
+    description.textContent = '正在显示全部安装包。DEB 按越狱环境区分，IPA 的最低系统要求见安装包条目。';
   }
 }
 
@@ -100,11 +100,7 @@ systemOverride.addEventListener('change', () => applyPackageRule(systemOverride.
 
 const ipaButton = document.querySelector('#ipa-download');
 if (IPA_DOWNLOAD_URL) {
-  const ipaUrl = new URL(IPA_DOWNLOAD_URL, REPOSITORY_URL).href;
-  ipaButton.disabled = false;
-  ipaButton.querySelector('span').textContent = '下载 .IPA';
-  document.querySelector('#ipa-note').textContent = '适用于 iOS 26、27 及更高版本。';
-  ipaButton.addEventListener('click', () => window.location.assign(ipaUrl));
+  ipaButton.href = new URL(IPA_DOWNLOAD_URL, REPOSITORY_URL).href;
 }
 
 function showToast(message) {

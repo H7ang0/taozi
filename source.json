@@ -6,6 +6,29 @@
   "website": "https://h7ang0.github.io/taozi/",
   "tintColor": "#5A4A9E",
   "featuredApps": [],
-  "apps": [],
+  "apps": [
+    {
+      "name": "官替已注入ThemeDuo",
+      "bundleIdentifier": "com.ss.iphone.ugc.Aweme",
+      "developerName": "ThemeDuo",
+      "localizedDescription": "已注入 ThemeDuo 的抖音 IPA。",
+      "category": "应用",
+      "iconURL": "https://h7ang0.github.io/taozi/CydiaIcon.png",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2026-12-05T22:06:01+08:00",
+          "localizedDescription": "已注入 ThemeDuo 的抖音 IPA。",
+          "downloadURL": "https://alist.xunhuisi.store/d/%E5%B7%A1%E5%9B%9E%E5%AF%BA%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8/%E5%B7%A1%E5%9B%9E%E5%AF%BA/%E5%AE%98%E6%9B%BF%E5%B7%B2%E6%B3%A8%E5%85%A5.ipa",
+          "size": 715626214,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.1.6",
+      "versionDate": "2026-12-05T22:06:01+08:00",
+      "downloadURL": "https://alist.xunhuisi.store/d/%E5%B7%A1%E5%9B%9E%E5%AF%BA%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8/%E5%B7%A1%E5%9B%9E%E5%AF%BA/%E5%AE%98%E6%9B%BF%E5%B7%B2%E6%B3%A8%E5%85%A5.ipa",
+      "size": 715626214
+    }
+  ],
   "news": []
 }
