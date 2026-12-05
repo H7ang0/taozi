@@ -1,17 +1,53 @@
 Package: com.xiaotaozi.themeduo
-Version: 1.1.6-beta1
-Architecture: iphoneos-arm64
+Name: ThemeDuo
+Description: Douyin external image themes, native settings entry and local account UID copy.
 Maintainer: H7ang0
-Installed-Size: 5024
+Author: H7ang0
+Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
 Conflicts: local.awemex.ui.rebuild
 Replaces: local.awemex.ui.rebuild
-Filename: debs/com.xiaotaozi.themeduo_1.1.6-beta1_iphoneos-arm64.deb
-Size: 2022476
-MD5sum: 1c6c4433d185bdc326e5a7f7830ce621
-SHA1: 281c033e0d0b05c6863ce26ebad69ff7fa8d4678
-SHA256: 45d9d48bfc87479ab0700cffd947b4d9f40f33ca3aea58cdf9ead62ec5808a46
-Section: Tweaks
-Description: Douyin external image themes, native settings entry and local account UID copy.
-Author: H7ang0
+Architecture: iphoneos-arm
+Version: 1.1.6-stable1
+Installed-Size: 4736
+Filename: debs/com.xiaotaozi.themeduo_1.1.6-stable1_iphoneos-arm.deb
+Size: 1955444
+MD5sum: ed6a4ac98d9c6d13e1692aac9d660272
+SHA1: 440d855213abdd3b43d641234c400895f164313a
+SHA256: 6933b653e64d3f39c60f9dd4a2835654c4dca2a37b56213b4ff995bc7b1b725b
+
+Package: com.xiaotaozi.themeduo
 Name: ThemeDuo
+Description: Douyin external image themes, native settings entry and local account UID copy.
+Maintainer: H7ang0
+Author: H7ang0
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
+Conflicts: local.awemex.ui.rebuild
+Replaces: local.awemex.ui.rebuild
+Architecture: iphoneos-arm64
+Version: 1.1.6-stable1
+Installed-Size: 4736
+Filename: debs/com.xiaotaozi.themeduo_1.1.6-stable1_iphoneos-arm64.deb
+Size: 1955482
+MD5sum: a997474158943d65471af31e9459cef8
+SHA1: 06b9e6cb353bc912412e51b5fa4a54c1a913d1e7
+SHA256: c6507ce49578fc8a95ec3b6321716c94f440465220b703fb41fa4284170ca36e
+
+Package: com.xiaotaozi.themeduo
+Name: ThemeDuo
+Description: Douyin external image themes, native settings entry and local account UID copy.
+Maintainer: H7ang0
+Author: H7ang0
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
+Conflicts: local.awemex.ui.rebuild
+Replaces: local.awemex.ui.rebuild
+Architecture: iphoneos-arm64e
+Version: 1.1.6-stable1
+Installed-Size: 4864
+Filename: debs/com.xiaotaozi.themeduo_1.1.6-stable1_iphoneos-arm64e.deb
+Size: 1966518
+MD5sum: 5d07a9dff202fd4a2e4d13c4e4899cba
+SHA1: 531619320b4a220f5536af8c6d746a162adeefd7
+SHA256: 6514ecfb5126e39e3fd28e6febde71e1e2a1e324f8e387021eaa24a4314a7a60
