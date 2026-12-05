@@ -29,7 +29,7 @@
       "lock": "0",
       "downloadURL": "https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo_1.1.6-stable2_iphoneos-arm.deb",
       "isLanZouCloud": "0",
-      "iconURL": "https://h7ang0.github.io/taozi/CydiaIcon.png",
+      "iconURL": "https://h7ang0.github.io/taozi/icons/themeduo-ipa.png",
       "tintColor": "5A4A9E",
       "size": "4527594"
     },
@@ -42,7 +42,7 @@
       "lock": "0",
       "downloadURL": "https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo_1.1.6-stable2_iphoneos-arm64.deb",
       "isLanZouCloud": "0",
-      "iconURL": "https://h7ang0.github.io/taozi/CydiaIcon.png",
+      "iconURL": "https://h7ang0.github.io/taozi/icons/themeduo-ipa.png",
       "tintColor": "5A4A9E",
       "size": "4527980"
     },
@@ -55,7 +55,7 @@
       "lock": "0",
       "downloadURL": "https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo_1.1.6-stable2_iphoneos-arm64e.deb",
       "isLanZouCloud": "0",
-      "iconURL": "https://h7ang0.github.io/taozi/CydiaIcon.png",
+      "iconURL": "https://h7ang0.github.io/taozi/icons/themeduo-ipa.png",
       "tintColor": "5A4A9E",
       "size": "4538820"
     }

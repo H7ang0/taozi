@@ -10,6 +10,7 @@ Replaces: local.awemex.ui.rebuild
 Architecture: iphoneos-arm
 Version: 1.1.6-stable2
 Installed-Size: 12008
+Icon: https://h7ang0.github.io/taozi/icons/themeduo-ipa.png
 Filename: debs/com.xiaotaozi.themeduo_1.1.6-stable2_iphoneos-arm.deb
 Size: 4527594
 MD5sum: 76fc13822ac297fdc2b001013a651188
@@ -28,6 +29,7 @@ Replaces: local.awemex.ui.rebuild
 Architecture: iphoneos-arm64
 Version: 1.1.6-stable2
 Installed-Size: 12008
+Icon: https://h7ang0.github.io/taozi/icons/themeduo-ipa.png
 Filename: debs/com.xiaotaozi.themeduo_1.1.6-stable2_iphoneos-arm64.deb
 Size: 4527980
 MD5sum: 4ab7190f520fa0c1e2646054d45c2c2d
@@ -46,6 +48,7 @@ Replaces: local.awemex.ui.rebuild
 Architecture: iphoneos-arm64e
 Version: 1.1.6-stable2
 Installed-Size: 12140
+Icon: https://h7ang0.github.io/taozi/icons/themeduo-ipa.png
 Filename: debs/com.xiaotaozi.themeduo_1.1.6-stable2_iphoneos-arm64e.deb
 Size: 4538820
 MD5sum: f9757d6da71688d0e8ddf1494b39ed38
