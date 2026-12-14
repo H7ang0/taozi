@@ -97,6 +97,11 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
 .bundle-id{display:block;margin-top:8px;color:var(--text-muted);font-size:11px;overflow-wrap:anywhere}
 .package-specs{margin-top:12px;display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--text-muted);font-size:10px}
 .package-specs span:first-child{color:var(--text)}
+#ipa-package .package-specs{font-size:12px}
+.ipa-notes,.ipa-warning{font-size:13px;line-height:1.7}
+.ipa-notes{margin-top:12px;color:var(--text-muted)}
+.ipa-warning{margin-top:6px}
+.ipa-warning strong{color:var(--accent);margin-right:.65em}
 .download-link{min-height:46px;display:inline-flex;align-items:center;justify-content:space-between;gap:24px;border:1px solid var(--line);padding:11px 14px;background:transparent;color:var(--text);font-size:11px;font-weight:550;letter-spacing:.04em;transition:transform .18s ease-out,opacity .18s ease-out}
 .download-link:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
 .download-link:active{transform:translateY(0);opacity:.65}
@@ -185,8 +190,8 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
       <p class="intro-cn">抖音主题插件官方源</p>
       <p class="lede">选择与你设备匹配的安装包，或直接将官方源添加到 Sileo。源地址不变，刷新即可获取新版本。</p>
       <div class="release-status" aria-label="当前版本信息">
-        <span class="status-item"><span class="status-dot" aria-hidden="true"></span><span class="status-label">LATEST</span> <span id="latest-version">1.1.7</span></span>
-        <span class="status-item"><span class="status-label">UPDATED</span> <span id="updated-date">2026.12.07</span></span>
+        <span class="status-item"><span class="status-dot" aria-hidden="true"></span><span class="status-label">LATEST</span> <span id="latest-version">1.1-8</span></span>
+        <span class="status-item"><span class="status-label">UPDATED</span> <span id="updated-date">2026.12.14</span></span>
       </div>
       <div class="device-panel" aria-live="polite">
         <div class="device-heading"><span>DEVICE / 设备识别</span><span class="device-local">LOCAL</span></div>
@@ -277,9 +282,11 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
           <div class="package-main">
             <div class="package-title-line"><img src="./icons/themeduo-ipa.png" width="48" height="48" alt=""><h3 class="package-title">官替已注入ThemeDuo</h3><span class="env-tag">IPA</span></div>
             <code class="bundle-id">com.ss.iphone.ugc.Aweme</code>
-            <div class="package-specs"><span>v1.1.6</span><span>iOS 15.0 或更高</span></div>
+            <div class="package-specs"><span>抖音 41.5.0 · ThemeDuo 1.1-8</span><span>iOS 15.0 或更高</span></div>
+            <p class="ipa-notes">新增消息分组卡片。首页、信息页和个人主页支持 Ins 风格布局。</p>
+            <p class="ipa-warning"><strong>兼容性提示</strong>不可与其他抖音美化插件或布局修改插件共存。</p>
           </div>
-          <a class="download-link" id="ipa-download" href="https://alist.xunhuisi.store/d/%E5%B7%A1%E5%9B%9E%E5%AF%BA%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8/%E5%B7%A1%E5%9B%9E%E5%AF%BA/%E5%AE%98%E6%9B%BF%E5%B7%B2%E6%B3%A8%E5%85%A5.ipa">
+          <a class="download-link" id="ipa-download" href="https://pan.cayeye.uno/d/themeduo/com.ss.iphone.ugc.Aweme_41.5.0_decrypted_41.5.0_1797237072-LC-signed.ipa?sign=xnQhcp4wL7H2KsEN4oS-PkpmYakH2XHA45LvmLPYB-U=:0">
             <span>下载 .IPA</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 20h14"/></svg>
           </a>
         </article>
@@ -303,6 +310,6 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
 <footer class="footer"><span>THEMEDUO / OFFICIAL SOURCE</span><span>GITHUB PAGES · 2026</span></footer>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script type="module" src="./src/main.js"></script>
+<script type="module" src="./src/main.js?v=ipa-4150-118"></script>
 </body>
 </html>

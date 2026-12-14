@@ -2,7 +2,7 @@ const REPOSITORY_URL = 'https://h7ang0.github.io/taozi/';
 const QNQ_SOURCE_URL = 'https://h7ang0.github.io/taozi/appstore';
 const LCSIGN_SOURCE_URL = 'https://h7ang0.github.io/taozi/source.json';
 // 上传 IPA 后填入完整地址或站内路径，例如 'ipa/ThemeDuo.ipa'。
-const IPA_DOWNLOAD_URL = 'https://alist.xunhuisi.store/d/%E5%B7%A1%E5%9B%9E%E5%AF%BA%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8/%E5%B7%A1%E5%9B%9E%E5%AF%BA/%E5%AE%98%E6%9B%BF%E5%B7%B2%E6%B3%A8%E5%85%A5.ipa';
+const IPA_DOWNLOAD_URL = 'https://pan.cayeye.uno/d/themeduo/com.ss.iphone.ugc.Aweme_41.5.0_decrypted_41.5.0_1797237072-LC-signed.ipa?sign=xnQhcp4wL7H2KsEN4oS-PkpmYakH2XHA45LvmLPYB-U=:0';
 const copyButton = document.querySelector('#copy-source');
 const copyQnqButton = document.querySelector('#copy-qnq');
 const copyLcsignButton = document.querySelector('#copy-lcsign');
