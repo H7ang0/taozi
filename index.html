@@ -51,7 +51,12 @@ button,a{-webkit-tap-highlight-color:transparent}
 h1{font-size:clamp(3.25rem,14vw,5rem);font-weight:650;line-height:.96;letter-spacing:-.075em;color:var(--text);white-space:nowrap}
 h1 span{color:var(--accent)}
 .intro-cn{margin-top:20px;font-size:20px;font-weight:550;letter-spacing:-.03em;line-height:1.4}
-.lede{max-width:34ch;margin-top:16px;color:var(--text-muted);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:15px;line-height:1.8}
+#announcement{margin:22px 0 0;border-left:2px solid var(--accent);padding-left:16px;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+#announcement h2{font-size:13px;letter-spacing:.06em;color:var(--accent)}
+#announcement p{margin-top:6px;font-size:14px;line-height:1.7;text-wrap:pretty}
+#announcement .notice-tip{color:var(--text-muted);font-size:13px}
+#announcement a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+#announcement a:hover{color:var(--accent)}
 .release-status{display:flex;flex-wrap:wrap;gap:8px 20px;margin:32px 0 20px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.04em}
 .device-panel{margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid var(--line)}
 .device-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;color:var(--text-muted);font-size:10px;letter-spacing:.1em}
@@ -188,7 +193,12 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
       <p class="kicker">Official repository / 官方源</p>
       <h1 id="page-title">ThemeDuo<span>.</span></h1>
       <p class="intro-cn">抖音主题插件官方源</p>
-      <p class="lede">选择与你设备匹配的安装包，或直接将官方源添加到 Sileo。源地址不变，刷新即可获取新版本。</p>
+      <section id="announcement" aria-labelledby="notice-title">
+        <h2 id="notice-title">软件源公告</h2>
+        <p>抖音 41.6.0 官替版和多开版均已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。</p>
+        <p class="notice-tip">这两个版本无需重复注入。给抖音原包自签时，请下载 <a href="#dylib">ThemeDuo.dylib</a>。</p>
+        <p class="notice-tip">越狱用户请刷新软件源，按设备环境选择<a href="#packages">越狱包</a>。为方便从旧版升级，Sileo 中的版本号为 1.1.9。</p>
+      </section>
       <div class="release-status" aria-label="当前版本信息">
         <span class="status-item"><span class="status-dot" aria-hidden="true"></span><span class="status-label">LATEST</span> <span id="latest-version">1.1-9</span></span>
         <span class="status-item"><span class="status-label">UPDATED</span> <span id="updated-date">2026.12.19</span></span>

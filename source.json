@@ -1,7 +1,7 @@
 {
   "name": "ThemeDuo",
   "subtitle": "抖音主题插件官方源",
-  "description": "ThemeDuo 抖音主题插件官方软件源。",
+  "description": "抖音 41.6.0 官替版和多开版均已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。这两个版本无需重复注入。",
   "iconURL": "https://h7ang0.github.io/taozi/CydiaIcon.png?v=376748f5cf5b",
   "website": "https://h7ang0.github.io/taozi/",
   "tintColor": "#5A4A9E",
@@ -54,5 +54,15 @@
       "versionDescription": "已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。\n请勿与其他抖音美化或布局修改插件同时使用。"
     }
   ],
-  "news": []
+  "news": [
+    {
+      "title": "抖音 41.6.0 官替版和多开版已更新",
+      "identifier": "themeduo-1-1-9-aweme-41-6-0",
+      "caption": "两版均已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。",
+      "date": "2026-12-20",
+      "tintColor": "#5A4A9E",
+      "notify": false,
+      "url": "https://h7ang0.github.io/taozi/#announcement"
+    }
+  ]
 }

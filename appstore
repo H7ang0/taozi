@@ -1,6 +1,6 @@
 {
   "name": "ThemeDuo",
-  "message": "抖音 41.6.0 提供官替和多开两种安装包，均已注入 ThemeDuo 1.1-9。自签可单独下载动态库，越狱设备请按环境选择 DEB。",
+  "message": "抖音 41.6.0 官替版和多开版均已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。\n这两个版本无需重复注入。给抖音原包自签时，请下载 ThemeDuo.dylib。\n越狱用户请刷新软件源，按设备环境选择有根、无根或隐根版。为方便从旧版升级，Sileo 中的版本号为 1.1.9。",
   "identifier": "抖音主题插件官方源",
   "sourceURL": "https://h7ang0.github.io/taozi/appstore",
   "sourceicon": "https://h7ang0.github.io/taozi/CydiaIcon.png?v=376748f5cf5b",

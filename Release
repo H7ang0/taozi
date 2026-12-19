@@ -3,10 +3,10 @@ Label: ThemeDuo
 Suite: stable
 Codename: stable
 Components: main
-Description: ThemeDuo 越狱源 - 抖音主题插件官方源
+Description: ThemeDuo 1.1-9 已更新，适配抖音 41.6.0。请按越狱环境选择有根、无根或隐根版（APT 1.1.9）。
 Icon: https://h7ang0.github.io/taozi/CydiaIcon.png?v=376748f5cf5b
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
-Date: Sat, 19 Dec 2026 15:57:03 +0000
+Date: Sat, 19 Dec 2026 16:07:18 +0000
 SHA256:
  da7e49dc2b3fcebc27538a27744b37a4b2eadc7131ac9a6386f44f3d6e063d33 2086 Packages
  e6bc99399bbc5ec35a5a6b0a9c32b19c4f571a03bbc1425729fcd7b1f503e016 711 Packages.gz
