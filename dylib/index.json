@@ -1,5 +1,15 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-19",
   "dir": "dylib/",
-  "files": []
+  "files": [
+    {
+      "name": "ThemeDuo.dylib",
+      "version": "1.1-9",
+      "path": "dylib/ThemeDuo-1.1-9.dylib",
+      "downloadURL": "https://pan.cayeye.uno/d/themeduo/ThemeDuo.dylib?sign=9Pe-rzKVyRBEduJn46763AcmpUsVIQ8geYWGaKjx_eg=:0",
+      "size": 6588560,
+      "sha256": "4ab1ce571ab5f2ce33af8c8a10e7906d26b637c1689332b7239dc78faba9736b",
+      "description": "用于自签注入，已注入 ThemeDuo 的安装包无需重复注入。"
+    }
+  ]
 }

@@ -8,14 +8,14 @@ Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
 Conflicts: local.awemex.ui.rebuild
 Replaces: local.awemex.ui.rebuild
 Architecture: iphoneos-arm
-Version: 1.1.8
-Installed-Size: 12616
+Version: 1.1.9
+Installed-Size: 14768
 Icon: https://h7ang0.github.io/taozi/icons/themeduo-ipa.png
-Filename: debs/com.xiaotaozi.themeduo_1.1.8_9ab776264e2d_iphoneos-arm.deb
-Size: 4896068
-MD5sum: 88db75c72272c6930bfd4c57d2af64eb
-SHA1: 4615c0866743dd213ea4a1e34dfb66033fe1a69c
-SHA256: 9ab776264e2da45263c942b0a07f3e3cd3077ea92951b8f27032a5ae1a21c395
+Filename: debs/com.xiaotaozi.themeduo_1.1.9_924e79191bc9_iphoneos-arm.deb
+Size: 5559024
+MD5sum: e3b25669f34b4b9bfc78f46484b691e6
+SHA1: 45c499a3ca757fcaf223661931ce2c40d2c0ca6f
+SHA256: 924e79191bc9198da02c7540fb7c11e1b67f9b91674559a8fce9e692302fc20b
 
 Package: com.xiaotaozi.themeduo
 Name: ThemeDuo
@@ -27,14 +27,14 @@ Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
 Conflicts: local.awemex.ui.rebuild
 Replaces: local.awemex.ui.rebuild
 Architecture: iphoneos-arm64
-Version: 1.1.8
-Installed-Size: 12616
+Version: 1.1.9
+Installed-Size: 14768
 Icon: https://h7ang0.github.io/taozi/icons/themeduo-ipa.png
-Filename: debs/com.xiaotaozi.themeduo_1.1.8_0090cee4424c_iphoneos-arm64.deb
-Size: 4898794
-MD5sum: c063c2c6dbb4ace759553525b1615a2e
-SHA1: 6b76078d838532c6fd7fb3d8cb2251815a39004e
-SHA256: 0090cee4424c35d2e7148c5437632811fc242139038b687011e51e47379e4120
+Filename: debs/com.xiaotaozi.themeduo_1.1.9_fd802a2c9475_iphoneos-arm64.deb
+Size: 5561006
+MD5sum: 1ec239a1a01fcc9d67e034dc597157cf
+SHA1: ebdf5748c2fea04b41e1d69402efe6ceb50698a0
+SHA256: fd802a2c9475d64b0af25efa766b90f49036518ef130aa47c790145cf05c3b6b
 
 Package: com.xiaotaozi.themeduo
 Name: ThemeDuo
@@ -46,12 +46,12 @@ Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
 Conflicts: local.awemex.ui.rebuild
 Replaces: local.awemex.ui.rebuild
 Architecture: iphoneos-arm64e
-Version: 1.1.8
-Installed-Size: 12616
+Version: 1.1.9
+Installed-Size: 14768
 Icon: https://h7ang0.github.io/taozi/icons/themeduo-ipa.png
-Filename: debs/com.xiaotaozi.themeduo_1.1.8_a3d83c299179_iphoneos-arm64e.deb
-Size: 4899184
-MD5sum: 25e2f0c208dc8e4d879f5a345bfc3b95
-SHA1: dd491a4f945f0bfeedbadfb00ec5d78283449ca5
-SHA256: a3d83c2991798e830fb213d5f3459a8c900c12c16cf8f3b8d2d9a26328c5fb56
+Filename: debs/com.xiaotaozi.themeduo_1.1.9_8fb2dc476b75_iphoneos-arm64e.deb
+Size: 5560978
+MD5sum: db091b3232bb4dc7c87e7769c92d78ab
+SHA1: e82f2a4405d7e6a19e94b21c40194d532c249ccc
+SHA256: 8fb2dc476b750a48fd2858ec8d366a3291dd4951e7150d826f9a1ea5cd2ddb75
 

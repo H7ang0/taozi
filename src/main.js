@@ -1,8 +1,6 @@
 const REPOSITORY_URL = 'https://h7ang0.github.io/taozi/';
 const QNQ_SOURCE_URL = 'https://h7ang0.github.io/taozi/appstore';
 const LCSIGN_SOURCE_URL = 'https://h7ang0.github.io/taozi/source.json';
-// 上传 IPA 后填入完整地址或站内路径，例如 'ipa/ThemeDuo.ipa'。
-const IPA_DOWNLOAD_URL = 'https://pan.cayeye.uno/d/themeduo/41.5.0%261.1-8%20%E5%AE%98%E6%9B%BF.ipa?sign=LlxBahp7Vi92MU_-u1bF8ESIu9q8sizXy2rMsC-1weY=:0';
 const copyButton = document.querySelector('#copy-source');
 const copyQnqButton = document.querySelector('#copy-qnq');
 const copyLcsignButton = document.querySelector('#copy-lcsign');
@@ -67,41 +65,30 @@ function renderDevice(device) {
   }
 }
 
-function automaticRule() {
-  if (!currentDevice.isAppleMobile) return 'all';
-  return currentDevice.major !== null && currentDevice.major >= 26 ? 'modern' : 'legacy';
-}
-
-function applyPackageRule(requestedRule = systemOverride.value) {
-  const rule = requestedRule === 'auto' ? automaticRule() : requestedRule;
+function applyPackageRule(rule = systemOverride.value) {
+  const major = currentDevice.major;
+  const suggestHide = currentDevice.isAppleMobile && major !== null && major >= 17;
   document.querySelectorAll('[data-package-kind]').forEach(row => {
     const isDeb = row.dataset.packageKind === 'deb';
-    row.hidden = isDeb ? rule === 'modern' : rule === 'legacy';
+    if (rule === 'legacy') row.hidden = !isDeb;
+    else if (rule === 'modern') row.hidden = isDeb;
+    else row.hidden = rule === 'auto' && suggestHide && isDeb && row.dataset.environment !== 'roothide';
   });
-
-  const visibleCount = [...document.querySelectorAll('[data-package-kind]')].filter(row => !row.hidden).length;
-  document.querySelector('#package-count').textContent = `${visibleCount} ${visibleCount === 1 ? 'PACKAGE' : 'PACKAGES'}`;
-  const description = document.querySelector('#package-description');
-  if (rule === 'modern') {
-    const prefix = requestedRule === 'auto' && currentDevice.major !== null
-      ? `已识别为 ${currentDevice.device === 'iPad' ? 'iPadOS' : 'iOS'} ${currentDevice.major}.x，`
-      : '已手动切换，';
-    description.textContent = `${prefix}当前显示 IPA 安装包。`;
-  } else if (rule === 'legacy') {
-    description.textContent = 'iOS 18 或更早版本请根据越狱环境选择 DEB；仅按系统版本无法判断 Rootless、Rootful 或 RootHide。';
-  } else {
-    description.textContent = '正在显示全部安装包。DEB 按越狱环境区分，IPA 的最低系统要求见安装包条目。';
-  }
+  const count = document.querySelectorAll('[data-package-kind]:not([hidden])').length;
+  document.querySelector('#package-count').textContent = count + (count === 1 ? ' PACKAGE' : ' PACKAGES');
+  const tips = {
+    legacy: '请按设备实际越狱环境选择安装包。APT 包版本为 1.1.9。',
+    modern: '请选择官替或多开，两个安装包均已注入 ThemeDuo 1.1-9。',
+    all: '请按安装方式选择。越狱设备请先确认越狱环境。'
+  };
+  document.querySelector('#package-description').textContent = rule === 'auto' && suggestHide
+    ? '当前显示隐根越狱包及两种 IPA。请先确认设备和越狱环境，或切换为显示全部安装包。'
+    : (tips[rule] || tips.all);
 }
 
 renderDevice(currentDevice);
 applyPackageRule('auto');
 systemOverride.addEventListener('change', () => applyPackageRule(systemOverride.value));
-
-const ipaButton = document.querySelector('#ipa-download');
-if (IPA_DOWNLOAD_URL) {
-  ipaButton.href = new URL(IPA_DOWNLOAD_URL, REPOSITORY_URL).href;
-}
 
 function showToast(message) {
   window.clearTimeout(toastTimer);
@@ -176,13 +163,6 @@ function displayDate(date) {
   return String(date || '').replaceAll('-', '.');
 }
 
-function makeElement(tag, className, text) {
-  const element = document.createElement(tag);
-  if (className) element.className = className;
-  if (text !== undefined) element.textContent = String(text);
-  return element;
-}
-
 async function loadReleaseMetadata() {
   try {
     const response = await fetch(new URL('changelog.json', REPOSITORY_URL), { cache: 'no-cache' });
@@ -206,7 +186,7 @@ async function loadDylib() {
     document.querySelector('.file-name').textContent = file.name;
     const metadata = document.querySelector('.file-meta');
     const size = `${Math.round((file.size || 0) / 1024).toLocaleString('en-US')} KB`;
-    metadata.replaceChildren(makeElement('span', '', file.path), document.createElement('br'), makeElement('span', '', size));
+    metadata.textContent = [file.version && 'ThemeDuo ' + file.version, size].filter(Boolean).join(' · ');
     const link = document.querySelector('.dylib-link');
     link.href = new URL(file.path, REPOSITORY_URL).href;
     link.setAttribute('aria-label', `下载 ${file.name}`);

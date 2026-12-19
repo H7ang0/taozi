@@ -8,27 +8,50 @@
   "featuredApps": [],
   "apps": [
     {
-      "name": "官替已注入ThemeDuo",
+      "name": "抖音 41.6.0 官替",
       "bundleIdentifier": "com.ss.iphone.ugc.Aweme",
       "developerName": "ThemeDuo",
-      "localizedDescription": "抖音 41.5.0 · ThemeDuo 1.1-8\n新增消息分组卡片。\n首页、信息页和个人主页支持 Ins 风格布局。\n兼容性提示　不可与其他抖音美化插件或布局修改插件共存。",
+      "localizedDescription": "已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。\n请勿与其他抖音美化或布局修改插件同时使用。",
       "category": "应用",
       "iconURL": "https://h7ang0.github.io/taozi/icons/themeduo-ipa.png",
       "versions": [
         {
-          "version": "41.5.0 1.1-8",
-          "date": "2026-12-14T16:52:29+08:00",
-          "localizedDescription": "抖音 41.5.0 · ThemeDuo 1.1-8\n新增消息分组卡片。\n首页、信息页和个人主页支持 Ins 风格布局。\n兼容性提示　不可与其他抖音美化插件或布局修改插件共存。",
-          "downloadURL": "https://pan.cayeye.uno/d/themeduo/41.5.0%261.1-8%20%E5%AE%98%E6%9B%BF.ipa?sign=LlxBahp7Vi92MU_-u1bF8ESIu9q8sizXy2rMsC-1weY=:0",
-          "size": 716872270,
+          "version": "41.6.0",
+          "date": "2026-12-19T23:57:03+08:00",
+          "localizedDescription": "已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。\n请勿与其他抖音美化或布局修改插件同时使用。",
+          "downloadURL": "https://pan.cayeye.uno/d/themeduo/%E6%8A%96%E9%9F%B3-41.6.0_41.6.0_1797694780-LC-signed.ipa?sign=t5w9eMG0yyjqw5PGwE_Nt2r2Rv7_U3sv5-QaniDBWTY=:0",
+          "size": 721591360,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "41.5.0 1.1-8",
-      "versionDate": "2026-12-14T16:52:29+08:00",
-      "downloadURL": "https://pan.cayeye.uno/d/themeduo/41.5.0%261.1-8%20%E5%AE%98%E6%9B%BF.ipa?sign=LlxBahp7Vi92MU_-u1bF8ESIu9q8sizXy2rMsC-1weY=:0",
-      "size": 716872270,
-      "versionDescription": "抖音 41.5.0 · ThemeDuo 1.1-8\n新增消息分组卡片。\n首页、信息页和个人主页支持 Ins 风格布局。\n兼容性提示　不可与其他抖音美化插件或布局修改插件共存。"
+      "version": "41.6.0",
+      "versionDate": "2026-12-19T23:57:03+08:00",
+      "downloadURL": "https://pan.cayeye.uno/d/themeduo/%E6%8A%96%E9%9F%B3-41.6.0_41.6.0_1797694780-LC-signed.ipa?sign=t5w9eMG0yyjqw5PGwE_Nt2r2Rv7_U3sv5-QaniDBWTY=:0",
+      "size": 721591360,
+      "versionDescription": "已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。\n请勿与其他抖音美化或布局修改插件同时使用。"
+    },
+    {
+      "name": "抖音 41.6.0 多开",
+      "bundleIdentifier": "com.ss.iphone.ugc.Aweme1",
+      "developerName": "ThemeDuo",
+      "localizedDescription": "已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。\n请勿与其他抖音美化或布局修改插件同时使用。",
+      "category": "应用",
+      "iconURL": "https://h7ang0.github.io/taozi/icons/themeduo-ipa.png",
+      "versions": [
+        {
+          "version": "41.6.0",
+          "date": "2026-12-19T23:57:03+08:00",
+          "localizedDescription": "已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。\n请勿与其他抖音美化或布局修改插件同时使用。",
+          "downloadURL": "https://pan.cayeye.uno/d/themeduo/%E6%8A%96%E9%9F%B3-41.6.0_41.6.0_1797694832-LC-signed.ipa?sign=wgtN4UJ7EqUvuPjtOrWU7yQTMxXGkBBJiuIDgQHSiiY=:0",
+          "size": 721592795,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "41.6.0",
+      "versionDate": "2026-12-19T23:57:03+08:00",
+      "downloadURL": "https://pan.cayeye.uno/d/themeduo/%E6%8A%96%E9%9F%B3-41.6.0_41.6.0_1797694832-LC-signed.ipa?sign=wgtN4UJ7EqUvuPjtOrWU7yQTMxXGkBBJiuIDgQHSiiY=:0",
+      "size": 721592795,
+      "versionDescription": "已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。\n请勿与其他抖音美化或布局修改插件同时使用。"
     }
   ],
   "news": []

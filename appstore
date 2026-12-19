@@ -1,6 +1,6 @@
 {
   "name": "ThemeDuo",
-  "message": "ThemeDuo 免费主题美化插件。IPA 适用于抖音 41.5.0，内含 ThemeDuo 1.1-8。请按设备的越狱环境选择 DEB 安装包。",
+  "message": "抖音 41.6.0 提供官替和多开两种安装包，均已注入 ThemeDuo 1.1-9。自签可单独下载动态库，越狱设备请按环境选择 DEB。",
   "identifier": "抖音主题插件官方源",
   "sourceURL": "https://h7ang0.github.io/taozi/appstore",
   "sourceicon": "https://h7ang0.github.io/taozi/CydiaIcon.png?v=376748f5cf5b",
@@ -8,56 +8,82 @@
   "unlockURL": "",
   "apps": [
     {
-      "name": "官替已注入ThemeDuo",
+      "name": "抖音 41.6.0 官替",
       "type": 0,
-      "version": "41.5.0 1.1-8",
-      "versionDate": "2026-12-14T16:52:29+08:00",
-      "versionDescription": "抖音 41.5.0 · ThemeDuo 1.1-8\n新增消息分组卡片。\n首页、信息页和个人主页支持 Ins 风格布局。\n兼容性提示　不可与其他抖音美化插件或布局修改插件共存。",
+      "version": "41.6.0",
+      "versionDate": "2026-12-19T23:57:03+08:00",
+      "versionDescription": "已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。\n请勿与其他抖音美化或布局修改插件同时使用。",
       "lock": "0",
-      "downloadURL": "https://pan.cayeye.uno/d/themeduo/41.5.0%261.1-8%20%E5%AE%98%E6%9B%BF.ipa?sign=LlxBahp7Vi92MU_-u1bF8ESIu9q8sizXy2rMsC-1weY=:0",
+      "downloadURL": "https://pan.cayeye.uno/d/themeduo/%E6%8A%96%E9%9F%B3-41.6.0_41.6.0_1797694780-LC-signed.ipa?sign=t5w9eMG0yyjqw5PGwE_Nt2r2Rv7_U3sv5-QaniDBWTY=:0",
       "isLanZouCloud": "0",
       "iconURL": "https://h7ang0.github.io/taozi/icons/themeduo-ipa.png",
       "tintColor": "5A4A9E",
-      "size": "716872270"
+      "size": "721591360"
+    },
+    {
+      "name": "抖音 41.6.0 多开",
+      "type": 0,
+      "version": "41.6.0",
+      "versionDate": "2026-12-19T23:57:03+08:00",
+      "versionDescription": "已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。\n请勿与其他抖音美化或布局修改插件同时使用。",
+      "lock": "0",
+      "downloadURL": "https://pan.cayeye.uno/d/themeduo/%E6%8A%96%E9%9F%B3-41.6.0_41.6.0_1797694832-LC-signed.ipa?sign=wgtN4UJ7EqUvuPjtOrWU7yQTMxXGkBBJiuIDgQHSiiY=:0",
+      "isLanZouCloud": "0",
+      "iconURL": "https://h7ang0.github.io/taozi/icons/themeduo-ipa.png",
+      "tintColor": "5A4A9E",
+      "size": "721592795"
+    },
+    {
+      "name": "ThemeDuo.dylib",
+      "type": "5",
+      "version": "1.1-9",
+      "versionDate": "2026-12-19T23:57:03+08:00",
+      "versionDescription": "ThemeDuo 1.1-9\n用于自签注入，已注入 ThemeDuo 的安装包无需重复注入。",
+      "lock": "0",
+      "downloadURL": "https://pan.cayeye.uno/d/themeduo/ThemeDuo.dylib?sign=9Pe-rzKVyRBEduJn46763AcmpUsVIQ8geYWGaKjx_eg=:0",
+      "isLanZouCloud": "0",
+      "iconURL": "https://h7ang0.github.io/taozi/icons/themeduo-ipa.png",
+      "tintColor": "5A4A9E",
+      "size": "6588560"
     },
     {
       "name": "ThemeDuo 有根版.deb",
       "type": "5",
-      "version": "1.1.8",
-      "versionDate": "2026-12-14T17:12:43+08:00",
-      "versionDescription": "抖音 41.5.0 · ThemeDuo 1.1-8 · 有根版（iphoneos-arm）\n新增消息分组卡片。\n首页、信息页和个人主页支持 Ins 风格布局。\n不可与其他抖音美化插件或布局修改插件共存。",
+      "version": "1.1-9",
+      "versionDate": "2026-12-19T23:57:03+08:00",
+      "versionDescription": "ThemeDuo 1.1-9 · 有根版（iphoneos-arm）\n适用于采用有根越狱的老设备，需 iOS 15 或更高版本。\n请勿与其他抖音美化或布局修改插件同时使用。",
       "lock": "0",
-      "downloadURL": "https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo_1.1.8_9ab776264e2d_iphoneos-arm.deb",
+      "downloadURL": "https://pan.cayeye.uno/d/themeduo/ThemeDuo-1.1-9-%E6%9C%89%E6%A0%B9_iphoneos-arm.deb?sign=vTVC8_UEwE0A64APhqOgdKvc4eqg7Hb-EW22Yf7Zw3A=:0",
       "isLanZouCloud": "0",
       "iconURL": "https://h7ang0.github.io/taozi/icons/themeduo-ipa.png",
       "tintColor": "5A4A9E",
-      "size": "4896068"
+      "size": "5558998"
     },
     {
       "name": "ThemeDuo 无根版.deb",
       "type": "5",
-      "version": "1.1.8",
-      "versionDate": "2026-12-14T17:12:43+08:00",
-      "versionDescription": "抖音 41.5.0 · ThemeDuo 1.1-8 · 无根版（iphoneos-arm64）\n新增消息分组卡片。\n首页、信息页和个人主页支持 Ins 风格布局。\n不可与其他抖音美化插件或布局修改插件共存。",
+      "version": "1.1-9",
+      "versionDate": "2026-12-19T23:57:03+08:00",
+      "versionDescription": "ThemeDuo 1.1-9 · 无根版（iphoneos-arm64）\n适用于 iOS 15–16 无根越狱设备。\n请勿与其他抖音美化或布局修改插件同时使用。",
       "lock": "0",
-      "downloadURL": "https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo_1.1.8_0090cee4424c_iphoneos-arm64.deb",
+      "downloadURL": "https://pan.cayeye.uno/d/themeduo/ThemeDuo-1.1-9-%E6%97%A0%E6%A0%B9_iphoneos-arm64.deb?sign=aOzmVj2bi8aqFbIQij2wRO9SC5y7Lvfcm22Zxmutpac=:0",
       "isLanZouCloud": "0",
       "iconURL": "https://h7ang0.github.io/taozi/icons/themeduo-ipa.png",
       "tintColor": "5A4A9E",
-      "size": "4898794"
+      "size": "5560978"
     },
     {
       "name": "ThemeDuo 隐根版.deb",
       "type": "5",
-      "version": "1.1.8",
-      "versionDate": "2026-12-14T17:12:43+08:00",
-      "versionDescription": "抖音 41.5.0 · ThemeDuo 1.1-8 · 隐根版（iphoneos-arm64e）\n新增消息分组卡片。\n首页、信息页和个人主页支持 Ins 风格布局。\n不可与其他抖音美化插件或布局修改插件共存。",
+      "version": "1.1-9",
+      "versionDate": "2026-12-19T23:57:03+08:00",
+      "versionDescription": "ThemeDuo 1.1-9 · 隐根版（iphoneos-arm64e）\n适用于 iOS 17–26 隐根越狱环境。iOS 26 请先确认设备已完成兼容越狱，涉及部分 iPhone 15 系列机型及 iPhone 13。\n请勿与其他抖音美化或布局修改插件同时使用。",
       "lock": "0",
-      "downloadURL": "https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo_1.1.8_a3d83c299179_iphoneos-arm64e.deb",
+      "downloadURL": "https://pan.cayeye.uno/d/themeduo/ThemeDuo-1.1-9-%E9%9A%90%E6%A0%B9_iphoneos-arm64e.deb?sign=g9TSuoDZOpRnZ0hddCodfVjG-oJ5vJXpMKRgXiwLUSk=:0",
       "isLanZouCloud": "0",
       "iconURL": "https://h7ang0.github.io/taozi/icons/themeduo-ipa.png",
       "tintColor": "5A4A9E",
-      "size": "4899184"
+      "size": "5560964"
     }
   ]
 }

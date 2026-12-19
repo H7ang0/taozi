@@ -22,8 +22,13 @@
 
 ## 当前安装包
 
-源内提供 ThemeDuo 1.1-8（DEB 版本 1.1.8），包名为 `com.xiaotaozi.themeduo`。有根、无根、隐根分别使用 `iphoneos-arm`、`iphoneos-arm64`、`iphoneos-arm64e`。
+源内提供 ThemeDuo 1.1-9（DEB 版本 1.1.9），包名为 `com.xiaotaozi.themeduo`。有根、无根、隐根分别使用 `iphoneos-arm`、`iphoneos-arm64`、`iphoneos-arm64e`。
 插件注入抖音 `com.ss.iphone.ugc.Aweme`，依赖 iOS 15 或以上版本和 MobileSubstrate。
+
+## 软件源
+
+- [全能签](https://h7ang0.github.io/taozi/appstore) 提供两个 IPA、一个自签注入动态库和三种越狱安装包。
+- [LCSign](https://h7ang0.github.io/taozi/source.json) 提供抖音 41.6.0 官替版与多开版，两者均已注入 ThemeDuo 1.1-9。
 
 ## 首页
 
@@ -43,8 +48,8 @@ index.html          首页（越狱源页：头像/名称/一键跳转/插件列
 Packages            apt 索引
 Packages.gz         索引压缩包
 Release             扁平源元数据
-debs/               当前无根 deb 包
-dylib/              动态库清单（当前为空）
+debs/               有根、无根、隐根 deb 包
+dylib/              自签注入动态库和清单
 ```
 
 这是一个扁平源（flat repo），`Release` 与 `Packages` 都在仓库根目录，Sileo 添加

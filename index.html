@@ -97,7 +97,7 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
 .bundle-id{display:block;margin-top:8px;color:var(--text-muted);font-size:11px;overflow-wrap:anywhere}
 .package-specs{margin-top:12px;display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--text-muted);font-size:10px}
 .package-specs span:first-child{color:var(--text)}
-#ipa-package .package-specs{font-size:12px}
+[data-package-kind="ipa"] .package-specs{font-size:12px}
 .ipa-notes,.ipa-warning{font-size:13px;line-height:1.7}
 .ipa-notes{margin-top:12px;color:var(--text-muted)}
 .ipa-warning{margin-top:6px}
@@ -190,8 +190,8 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
       <p class="intro-cn">抖音主题插件官方源</p>
       <p class="lede">选择与你设备匹配的安装包，或直接将官方源添加到 Sileo。源地址不变，刷新即可获取新版本。</p>
       <div class="release-status" aria-label="当前版本信息">
-        <span class="status-item"><span class="status-dot" aria-hidden="true"></span><span class="status-label">LATEST</span> <span id="latest-version">1.1-8</span></span>
-        <span class="status-item"><span class="status-label">UPDATED</span> <span id="updated-date">2026.12.14</span></span>
+        <span class="status-item"><span class="status-dot" aria-hidden="true"></span><span class="status-label">LATEST</span> <span id="latest-version">1.1-9</span></span>
+        <span class="status-item"><span class="status-label">UPDATED</span> <span id="updated-date">2026.12.19</span></span>
       </div>
       <div class="device-panel" aria-live="polite">
         <div class="device-heading"><span>DEVICE / 设备识别</span><span class="device-local">LOCAL</span></div>
@@ -201,8 +201,8 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
           <label for="system-override">安装包规则</label>
           <select id="system-override" aria-label="手动选择安装包规则">
             <option value="auto">自动识别</option>
-            <option value="legacy">iOS 18 或更早 · DEB</option>
-            <option value="modern">iOS 26 或更高 · IPA</option>
+            <option value="legacy">越狱安装 · DEB</option>
+            <option value="modern">自签安装 · IPA</option>
             <option value="all">显示全部安装包</option>
           </select>
         </div>
@@ -224,7 +224,7 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
           <code class="source-url" id="qnq-source-url">https://h7ang0.github.io/taozi/appstore</code>
           <button class="copy-button" id="copy-qnq" type="button" aria-label="复制全能签软件源地址">复制</button>
         </div>
-        <p class="qnq-note">当前暂无可用动态库。</p>
+        <p class="qnq-note">官替、多开、自签动态库和三种越狱包。</p>
       </div>
       <div class="qnq-block">
         <a class="secondary-action" id="lcsign-link" href="loadcontroller://addsource?url=https%3A%2F%2Fh7ang0.github.io%2Ftaozi%2Fsource.json">
@@ -235,16 +235,16 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
           <code class="source-url" id="lcsign-source-url">https://h7ang0.github.io/taozi/source.json</code>
           <button class="copy-button" id="copy-lcsign" type="button" aria-label="复制 LCSign 软件源地址">复制</button>
         </div>
-        <p class="qnq-note">当前暂无可用动态库。</p>
+        <p class="qnq-note">包含抖音 41.6.0 官替版和多开版。</p>
       </div>
-      <p class="support-note"><strong>UNSIGNED / 未签名</strong><br>支持 ROOTLESS</p>
+      <p class="support-note"><strong>UNSIGNED / 未签名</strong><br>支持有根、无根、隐根</p>
     </div>
   </aside>
   <div class="content">
     <section class="section downloads-section" id="packages" aria-labelledby="packages-title">
       <div class="section-heading">
         <h2 id="packages-title">插件列表</h2>
-        <span class="section-meta" id="package-count">3 PACKAGES</span>
+        <span class="section-meta" id="package-count">5 PACKAGES</span>
       </div>
       <p class="section-desc" id="package-description">按越狱环境选择有根、无根或隐根安装包。</p>
       <div class="package-list">
@@ -252,9 +252,10 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
           <div class="package-main">
             <div class="package-title-line"><img src="./icons/themeduo-ipa.png" width="48" height="48" alt=""><h3 class="package-title">ThemeDuo</h3><span class="env-tag">有根 / Rootful</span></div>
             <code class="bundle-id">com.xiaotaozi.themeduo</code>
-            <div class="package-specs"><span>v1.1.8</span><span>iphoneos-arm</span></div>
+            <div class="package-specs"><span>ThemeDuo 1.1-9</span><span>iphoneos-arm</span></div>
+            <p class="ipa-notes">适用于采用有根越狱的老设备，需 iOS 15 或更高版本。</p>
           </div>
-          <a class="download-link" href="https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo_1.1.8_9ab776264e2d_iphoneos-arm.deb" download aria-label="下载 ThemeDuo 有根版 deb 安装包">
+          <a class="download-link" href="https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo_1.1.9_924e79191bc9_iphoneos-arm.deb" download aria-label="下载 ThemeDuo 有根版 deb 安装包">
             <span>下载 .DEB</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 20h14"/></svg>
           </a>
         </article>
@@ -262,31 +263,45 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
           <div class="package-main">
             <div class="package-title-line"><img src="./icons/themeduo-ipa.png" width="48" height="48" alt=""><h3 class="package-title">ThemeDuo</h3><span class="env-tag">无根 / Rootless</span></div>
             <code class="bundle-id">com.xiaotaozi.themeduo</code>
-            <div class="package-specs"><span>v1.1.8</span><span>iphoneos-arm64</span></div>
+            <div class="package-specs"><span>ThemeDuo 1.1-9</span><span>iphoneos-arm64</span></div>
+            <p class="ipa-notes">适用于 iOS 15–16 无根越狱设备。</p>
           </div>
-          <a class="download-link" href="https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo_1.1.8_0090cee4424c_iphoneos-arm64.deb" download aria-label="下载 ThemeDuo 无根版 deb 安装包">
+          <a class="download-link" href="https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo_1.1.9_fd802a2c9475_iphoneos-arm64.deb" download aria-label="下载 ThemeDuo 无根版 deb 安装包">
             <span>下载 .DEB</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 20h14"/></svg>
           </a>
         </article>
-        <article class="package-row" data-package-kind="deb">
+        <article class="package-row" data-package-kind="deb" data-environment="roothide">
           <div class="package-main">
             <div class="package-title-line"><img src="./icons/themeduo-ipa.png" width="48" height="48" alt=""><h3 class="package-title">ThemeDuo</h3><span class="env-tag">隐根 / RootHide</span></div>
             <code class="bundle-id">com.xiaotaozi.themeduo</code>
-            <div class="package-specs"><span>v1.1.8</span><span>iphoneos-arm64e</span></div>
+            <div class="package-specs"><span>ThemeDuo 1.1-9</span><span>iphoneos-arm64e</span></div>
+            <p class="ipa-notes">适用于 iOS 17–26 隐根越狱环境。iOS 26 请先确认设备已完成兼容越狱，涉及部分 iPhone 15 系列机型及 iPhone 13。</p>
           </div>
-          <a class="download-link" href="https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo_1.1.8_a3d83c299179_iphoneos-arm64e.deb" download aria-label="下载 ThemeDuo 隐根版 deb 安装包">
+          <a class="download-link" href="https://h7ang0.github.io/taozi/debs/com.xiaotaozi.themeduo_1.1.9_8fb2dc476b75_iphoneos-arm64e.deb" download aria-label="下载 ThemeDuo 隐根版 deb 安装包">
             <span>下载 .DEB</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 20h14"/></svg>
           </a>
         </article>
         <article class="package-row" id="ipa-package" data-package-kind="ipa">
           <div class="package-main">
-            <div class="package-title-line"><img src="./icons/themeduo-ipa.png" width="48" height="48" alt=""><h3 class="package-title">官替已注入ThemeDuo</h3><span class="env-tag">IPA</span></div>
+            <div class="package-title-line"><img src="./icons/themeduo-ipa.png" width="48" height="48" alt=""><h3 class="package-title">抖音 41.6.0 官替</h3><span class="env-tag">IPA</span></div>
             <code class="bundle-id">com.ss.iphone.ugc.Aweme</code>
-            <div class="package-specs"><span>抖音 41.5.0 · ThemeDuo 1.1-8</span><span>iOS 15.0 或更高</span></div>
-            <p class="ipa-notes">新增消息分组卡片。首页、信息页和个人主页支持 Ins 风格布局。</p>
-            <p class="ipa-warning"><strong>兼容性提示</strong>不可与其他抖音美化插件或布局修改插件共存。</p>
+            <div class="package-specs"><span>ThemeDuo 1.1-9</span><span>iOS 15.0 或更高</span></div>
+            <p class="ipa-notes">已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。</p>
+            <p class="ipa-warning"><strong>兼容性提示</strong>请勿与其他抖音美化或布局修改插件同时使用。</p>
           </div>
-          <a class="download-link" id="ipa-download" href="https://pan.cayeye.uno/d/themeduo/41.5.0%261.1-8%20%E5%AE%98%E6%9B%BF.ipa?sign=LlxBahp7Vi92MU_-u1bF8ESIu9q8sizXy2rMsC-1weY=:0">
+          <a class="download-link" id="ipa-download" href="https://pan.cayeye.uno/d/themeduo/%E6%8A%96%E9%9F%B3-41.6.0_41.6.0_1797694780-LC-signed.ipa?sign=t5w9eMG0yyjqw5PGwE_Nt2r2Rv7_U3sv5-QaniDBWTY=:0" aria-label="下载抖音 41.6.0 官替版 IPA">
+            <span>下载 .IPA</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 20h14"/></svg>
+          </a>
+        </article>
+        <article class="package-row" id="clone-package" data-package-kind="ipa">
+          <div class="package-main">
+            <div class="package-title-line"><img src="./icons/themeduo-ipa.png" width="48" height="48" alt=""><h3 class="package-title">抖音 41.6.0 多开</h3><span class="env-tag">IPA</span></div>
+            <code class="bundle-id">com.ss.iphone.ugc.Aweme1</code>
+            <div class="package-specs"><span>ThemeDuo 1.1-9</span><span>iOS 15.0 或更高</span></div>
+            <p class="ipa-notes">已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。</p>
+            <p class="ipa-warning"><strong>兼容性提示</strong>请勿与其他抖音美化或布局修改插件同时使用。</p>
+          </div>
+          <a class="download-link" id="clone-download" href="https://pan.cayeye.uno/d/themeduo/%E6%8A%96%E9%9F%B3-41.6.0_41.6.0_1797694832-LC-signed.ipa?sign=wgtN4UJ7EqUvuPjtOrWU7yQTMxXGkBBJiuIDgQHSiiY=:0" aria-label="下载抖音 41.6.0 多开版 IPA">
             <span>下载 .IPA</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 20h14"/></svg>
           </a>
         </article>
@@ -298,10 +313,11 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
           <h2 id="dylib-title">动态库下载</h2>
           <span class="section-meta">MANUAL</span>
         </div>
-        <p class="section-desc">当前暂无可用动态库。</p>
+        <p class="section-desc">用于自签注入，已注入 ThemeDuo 的安装包无需重复注入。</p>
         <div class="file-box">
-          <h3 class="file-name">暂无动态库</h3>
-          <p class="file-meta"></p>
+          <h3 class="file-name">ThemeDuo.dylib</h3>
+          <p class="file-meta">ThemeDuo 1.1-9 · 6.28 MiB</p>
+          <a class="download-link dylib-link" href="https://h7ang0.github.io/taozi/dylib/ThemeDuo-1.1-9.dylib" download="ThemeDuo.dylib">下载 ThemeDuo.dylib</a>
         </div>
       </section>
     </div>
@@ -310,6 +326,6 @@ h2{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
 <footer class="footer"><span>THEMEDUO / OFFICIAL SOURCE</span><span>GITHUB PAGES · 2026</span></footer>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script type="module" src="./src/main.js?v=ipa-4150-118"></script>
+<script type="module" src="./src/main.js?v=ipa-4160-119"></script>
 </body>
 </html>
