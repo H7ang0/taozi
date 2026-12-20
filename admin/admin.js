@@ -308,6 +308,13 @@ async function saveChangelog() {
 
 /* ---------- 软件源 ---------- */
 
+// Pages 对无扩展名的 appstore 不声明字符集。逐个转义 UTF-16 码元，让旧客户端也能按 ASCII 读取 JSON。
+function serializeAppstore(source) {
+  return JSON.stringify(source, null, 2).replace(/[\u007f-\uffff]/g, ch =>
+    '\\u' + ch.charCodeAt(0).toString(16).padStart(4, '0')
+  ) + '\n';
+}
+
 async function loadSources() {
   const [qnq, lcsign] = await Promise.all([getFileJson('appstore'), getFileJson('source.json')]);
   $('#qnq-name').value = qnq.name || '';
@@ -366,7 +373,7 @@ async function saveSources() {
     lver.localizedDescription = $('#lc-version-desc').value;
     const sha = await commitFiles(
       [
-        { path: 'appstore', text: `${JSON.stringify(qnq, null, 2)}\n` },
+        { path: 'appstore', text: serializeAppstore(qnq) },
         { path: 'source.json', text: `${JSON.stringify(lcsign, null, 2)}\n` }
       ],
       '后台更新软件源条目'
@@ -521,7 +528,7 @@ async function uploadAndCommit() {
         tintColor: '5A4A9E',
         size: String(pickedBuffer.byteLength)
       });
-      files.push({ path: 'appstore', text: `${JSON.stringify(qnq, null, 2)}\n` });
+      files.push({ path: 'appstore', text: serializeAppstore(qnq) });
 
       const lcsign = await getFileJson('source.json');
       lcsign.apps = (lcsign.apps || []).filter(app => app.bundleIdentifier !== 'com.xiaotaozi.themeduo.ipa');

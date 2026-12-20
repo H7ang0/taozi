@@ -1,18 +1,18 @@
 {
   "name": "ThemeDuo",
-  "message": "抖音 41.6.0 官替版和多开版均已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。\n这两个版本无需重复注入。给抖音原包自签时，请下载 ThemeDuo.dylib。\n越狱用户请刷新软件源，按设备环境选择有根、无根或隐根版。为方便从旧版升级，Sileo 中的版本号为 1.1.9。",
-  "identifier": "抖音主题插件官方源",
+  "message": "\u6296\u97f3 41.6.0 \u5b98\u66ff\u7248\u548c\u591a\u5f00\u7248\u5747\u5df2\u6ce8\u5165 ThemeDuo 1.1-9\uff0c\u652f\u6301\u9a8c\u8bc1\u7801\u767b\u5f55\u3001\u5546\u57ce\u652f\u4ed8\u548c\u56e2\u8d2d\u652f\u4ed8\u3002\n\u8fd9\u4e24\u4e2a\u7248\u672c\u65e0\u9700\u91cd\u590d\u6ce8\u5165\u3002\u7ed9\u6296\u97f3\u539f\u5305\u81ea\u7b7e\u65f6\uff0c\u8bf7\u4e0b\u8f7d ThemeDuo.dylib\u3002\n\u8d8a\u72f1\u7528\u6237\u8bf7\u5237\u65b0\u8f6f\u4ef6\u6e90\uff0c\u6309\u8bbe\u5907\u73af\u5883\u9009\u62e9\u6709\u6839\u3001\u65e0\u6839\u6216\u9690\u6839\u7248\u3002\u4e3a\u65b9\u4fbf\u4ece\u65e7\u7248\u5347\u7ea7\uff0cSileo \u4e2d\u7684\u7248\u672c\u53f7\u4e3a 1.1.9\u3002",
+  "identifier": "\u6296\u97f3\u4e3b\u9898\u63d2\u4ef6\u5b98\u65b9\u6e90",
   "sourceURL": "https://h7ang0.github.io/taozi/appstore",
   "sourceicon": "https://h7ang0.github.io/taozi/CydiaIcon.png?v=376748f5cf5b",
   "payURL": "",
   "unlockURL": "",
   "apps": [
     {
-      "name": "抖音 41.6.0 官替",
+      "name": "\u6296\u97f3 41.6.0 \u5b98\u66ff",
       "type": 0,
       "version": "41.6.0",
       "versionDate": "2026-12-19T23:57:03+08:00",
-      "versionDescription": "已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。\n请勿与其他抖音美化或布局修改插件同时使用。",
+      "versionDescription": "\u5df2\u6ce8\u5165 ThemeDuo 1.1-9\uff0c\u652f\u6301\u9a8c\u8bc1\u7801\u767b\u5f55\u3001\u5546\u57ce\u652f\u4ed8\u548c\u56e2\u8d2d\u652f\u4ed8\u3002\n\u8bf7\u52ff\u4e0e\u5176\u4ed6\u6296\u97f3\u7f8e\u5316\u6216\u5e03\u5c40\u4fee\u6539\u63d2\u4ef6\u540c\u65f6\u4f7f\u7528\u3002",
       "lock": "0",
       "downloadURL": "https://pan.cayeye.uno/d/themeduo/%E6%8A%96%E9%9F%B3-41.6.0_41.6.0_1797694780-LC-signed.ipa?sign=t5w9eMG0yyjqw5PGwE_Nt2r2Rv7_U3sv5-QaniDBWTY=:0",
       "isLanZouCloud": "0",
@@ -21,11 +21,11 @@
       "size": "721591360"
     },
     {
-      "name": "抖音 41.6.0 多开",
+      "name": "\u6296\u97f3 41.6.0 \u591a\u5f00",
       "type": 0,
       "version": "41.6.0",
       "versionDate": "2026-12-19T23:57:03+08:00",
-      "versionDescription": "已注入 ThemeDuo 1.1-9，支持验证码登录、商城支付和团购支付。\n请勿与其他抖音美化或布局修改插件同时使用。",
+      "versionDescription": "\u5df2\u6ce8\u5165 ThemeDuo 1.1-9\uff0c\u652f\u6301\u9a8c\u8bc1\u7801\u767b\u5f55\u3001\u5546\u57ce\u652f\u4ed8\u548c\u56e2\u8d2d\u652f\u4ed8\u3002\n\u8bf7\u52ff\u4e0e\u5176\u4ed6\u6296\u97f3\u7f8e\u5316\u6216\u5e03\u5c40\u4fee\u6539\u63d2\u4ef6\u540c\u65f6\u4f7f\u7528\u3002",
       "lock": "0",
       "downloadURL": "https://pan.cayeye.uno/d/themeduo/%E6%8A%96%E9%9F%B3-41.6.0_41.6.0_1797694832-LC-signed.ipa?sign=wgtN4UJ7EqUvuPjtOrWU7yQTMxXGkBBJiuIDgQHSiiY=:0",
       "isLanZouCloud": "0",
@@ -38,7 +38,7 @@
       "type": "5",
       "version": "1.1-9",
       "versionDate": "2026-12-19T23:57:03+08:00",
-      "versionDescription": "ThemeDuo 1.1-9\n用于自签注入，已注入 ThemeDuo 的安装包无需重复注入。",
+      "versionDescription": "ThemeDuo 1.1-9\n\u7528\u4e8e\u81ea\u7b7e\u6ce8\u5165\uff0c\u5df2\u6ce8\u5165 ThemeDuo \u7684\u5b89\u88c5\u5305\u65e0\u9700\u91cd\u590d\u6ce8\u5165\u3002",
       "lock": "0",
       "downloadURL": "https://pan.cayeye.uno/d/themeduo/ThemeDuo.dylib?sign=9Pe-rzKVyRBEduJn46763AcmpUsVIQ8geYWGaKjx_eg=:0",
       "isLanZouCloud": "0",
@@ -47,11 +47,11 @@
       "size": "6588560"
     },
     {
-      "name": "ThemeDuo 有根版.deb",
+      "name": "ThemeDuo \u6709\u6839\u7248.deb",
       "type": "5",
       "version": "1.1-9",
       "versionDate": "2026-12-19T23:57:03+08:00",
-      "versionDescription": "ThemeDuo 1.1-9 · 有根版（iphoneos-arm）\n适用于采用有根越狱的老设备，需 iOS 15 或更高版本。\n请勿与其他抖音美化或布局修改插件同时使用。",
+      "versionDescription": "ThemeDuo 1.1-9 \u00b7 \u6709\u6839\u7248\uff08iphoneos-arm\uff09\n\u9002\u7528\u4e8e\u91c7\u7528\u6709\u6839\u8d8a\u72f1\u7684\u8001\u8bbe\u5907\uff0c\u9700 iOS 15 \u6216\u66f4\u9ad8\u7248\u672c\u3002\n\u8bf7\u52ff\u4e0e\u5176\u4ed6\u6296\u97f3\u7f8e\u5316\u6216\u5e03\u5c40\u4fee\u6539\u63d2\u4ef6\u540c\u65f6\u4f7f\u7528\u3002",
       "lock": "0",
       "downloadURL": "https://pan.cayeye.uno/d/themeduo/ThemeDuo-1.1-9-%E6%9C%89%E6%A0%B9_iphoneos-arm.deb?sign=vTVC8_UEwE0A64APhqOgdKvc4eqg7Hb-EW22Yf7Zw3A=:0",
       "isLanZouCloud": "0",
@@ -60,11 +60,11 @@
       "size": "5558998"
     },
     {
-      "name": "ThemeDuo 无根版.deb",
+      "name": "ThemeDuo \u65e0\u6839\u7248.deb",
       "type": "5",
       "version": "1.1-9",
       "versionDate": "2026-12-19T23:57:03+08:00",
-      "versionDescription": "ThemeDuo 1.1-9 · 无根版（iphoneos-arm64）\n适用于 iOS 15–16 无根越狱设备。\n请勿与其他抖音美化或布局修改插件同时使用。",
+      "versionDescription": "ThemeDuo 1.1-9 \u00b7 \u65e0\u6839\u7248\uff08iphoneos-arm64\uff09\n\u9002\u7528\u4e8e iOS 15\u201316 \u65e0\u6839\u8d8a\u72f1\u8bbe\u5907\u3002\n\u8bf7\u52ff\u4e0e\u5176\u4ed6\u6296\u97f3\u7f8e\u5316\u6216\u5e03\u5c40\u4fee\u6539\u63d2\u4ef6\u540c\u65f6\u4f7f\u7528\u3002",
       "lock": "0",
       "downloadURL": "https://pan.cayeye.uno/d/themeduo/ThemeDuo-1.1-9-%E6%97%A0%E6%A0%B9_iphoneos-arm64.deb?sign=aOzmVj2bi8aqFbIQij2wRO9SC5y7Lvfcm22Zxmutpac=:0",
       "isLanZouCloud": "0",
@@ -73,11 +73,11 @@
       "size": "5560978"
     },
     {
-      "name": "ThemeDuo 隐根版.deb",
+      "name": "ThemeDuo \u9690\u6839\u7248.deb",
       "type": "5",
       "version": "1.1-9",
       "versionDate": "2026-12-19T23:57:03+08:00",
-      "versionDescription": "ThemeDuo 1.1-9 · 隐根版（iphoneos-arm64e）\n适用于 iOS 17–26 隐根越狱环境。iOS 26 请先确认设备已完成兼容越狱，涉及部分 iPhone 15 系列机型及 iPhone 13。\n请勿与其他抖音美化或布局修改插件同时使用。",
+      "versionDescription": "ThemeDuo 1.1-9 \u00b7 \u9690\u6839\u7248\uff08iphoneos-arm64e\uff09\n\u9002\u7528\u4e8e iOS 17\u201326 \u9690\u6839\u8d8a\u72f1\u73af\u5883\u3002iOS 26 \u8bf7\u5148\u786e\u8ba4\u8bbe\u5907\u5df2\u5b8c\u6210\u517c\u5bb9\u8d8a\u72f1\uff0c\u6d89\u53ca\u90e8\u5206 iPhone 15 \u7cfb\u5217\u673a\u578b\u53ca iPhone 13\u3002\n\u8bf7\u52ff\u4e0e\u5176\u4ed6\u6296\u97f3\u7f8e\u5316\u6216\u5e03\u5c40\u4fee\u6539\u63d2\u4ef6\u540c\u65f6\u4f7f\u7528\u3002",
       "lock": "0",
       "downloadURL": "https://pan.cayeye.uno/d/themeduo/ThemeDuo-1.1-9-%E9%9A%90%E6%A0%B9_iphoneos-arm64e.deb?sign=g9TSuoDZOpRnZ0hddCodfVjG-oJ5vJXpMKRgXiwLUSk=:0",
       "isLanZouCloud": "0",
