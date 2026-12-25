@@ -22,7 +22,7 @@
 
 ## 当前安装包
 
-源内提供 ThemeDuo 1.1-9（DEB 版本 1.1.9），包名为 `com.xiaotaozi.themeduo`。有根、无根、隐根分别使用 `iphoneos-arm`、`iphoneos-arm64`、`iphoneos-arm64e`。
+源内提供 ThemeDuo 41.7.0（DEB 版本 41.7.0），包名为 `com.xiaotaozi.themeduo`。有根、无根、隐根分别使用 `iphoneos-arm`、`iphoneos-arm64`、`iphoneos-arm64e`。
 插件注入抖音 `com.ss.iphone.ugc.Aweme`，依赖 iOS 15 或以上版本和 MobileSubstrate。
 
 ## 软件源

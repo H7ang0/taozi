@@ -77,8 +77,8 @@ function applyPackageRule(rule = systemOverride.value) {
   const count = document.querySelectorAll('[data-package-kind]:not([hidden])').length;
   document.querySelector('#package-count').textContent = count + (count === 1 ? ' PACKAGE' : ' PACKAGES');
   const tips = {
-    legacy: '请按设备实际越狱环境选择安装包。APT 包版本为 1.1.9。',
-    modern: '请选择官替或多开，两个安装包均已注入 ThemeDuo 1.1-9。',
+    legacy: '请按设备实际越狱环境选择安装包。APT 包版本为 41.7.0。',
+    modern: '请选择官替或多开，两个安装包均仅注入 ThemeDuo。',
     all: '请按安装方式选择。越狱设备请先确认越狱环境。'
   };
   document.querySelector('#package-description').textContent = rule === 'auto' && suggestHide
