@@ -28,7 +28,7 @@
 ## 软件源
 
 - [全能签](https://h7ang0.github.io/taozi/appstore) 提供两个 IPA、一个自签注入动态库和三种越狱安装包。
-- [LCSign](https://h7ang0.github.io/taozi/source.json) 提供抖音 41.6.0 官替版与多开版，两者均已注入 ThemeDuo 1.1-9。
+- [LCSign](https://h7ang0.github.io/taozi/source.json) 提供抖音 41.7.0 官替版与多开版，两者均仅注入 ThemeDuo。
 
 ## 首页
 
